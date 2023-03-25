@@ -15,4 +15,4 @@ rw add_succ a k,
 refl,
 ```
 
-https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/blob/ef94e3555fec6a1e950ab6b75c8dc6f558e4ccc7/My%20attempt%20prove%20(a+b)+c=a+(b+c).pdf
+[My attempt prove (a+b)+c=a+(b+c).pdf](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/files/11069408/My.attempt.prove.a%2Bb.%2Bc.a%2B.b%2Bc.pdf)
