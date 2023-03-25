@@ -15,4 +15,6 @@ rw add_succ a k,
 refl,
 ```
 
-[My attempt prove (a+b)+c=a+(b+c).pdf](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/files/11069408/My.attempt.prove.a%2Bb.%2Bc.a%2B.b%2Bc.pdf)
+[An early attempt prove (a+b)+c=a+(b+c).pdf](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/files/11069408/My.attempt.prove.a%2Bb.%2Bc.a%2B.b%2Bc.pdf)
+
+Zheng, it looks like there's addition of zero on the left. To me, that suggests using rw zero_add (I could be mistaken!). 
