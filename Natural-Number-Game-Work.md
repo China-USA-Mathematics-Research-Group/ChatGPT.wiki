@@ -21,7 +21,17 @@ Zheng, it looks like there's a "left addition" of zero. That suggests using rw z
 
 ## Level 4: add_comm (boss level)
 
-Code is coming soon!
+```
+Coming soon
+```
+
+## Level 5: succ_eq_add_one
+
+```
+Coming soon
+```
+
+## Level 6: add_right_comm
 
 ```
 Coming soon
