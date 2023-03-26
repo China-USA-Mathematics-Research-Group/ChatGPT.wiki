@@ -22,8 +22,16 @@ Zheng, it looks like there's a "left addition" of zero. That suggests using rw z
 ## Level 4: add_comm (boss level)
 
 ```
-Coming soon
+induction b with n hd,
+rw add_zero,
+rw zero_add,
+refl,
+rw add_succ,
+rw hd,
+rw succ_add,
+refl,
 ```
+
 
 ## Level 5: succ_eq_add_one
 
