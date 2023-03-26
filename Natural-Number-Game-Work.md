@@ -276,7 +276,7 @@ refl,
 ```
 ## Level 6: mul_pow
 
-I have struggled a bit at end, until I see the tip at end of level 9 of Multiplication World. The tip is to use simp.
+I have struggled a bit at end, until I see the tip at end of level 9 of Multiplication World. The tip is to use **simp**.
 ```
 induction n with k hd,
 rw pow_zero,
