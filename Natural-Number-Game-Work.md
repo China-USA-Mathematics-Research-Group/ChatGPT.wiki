@@ -167,7 +167,16 @@ rw add_right_comm,
 refl,
 
 ```
-
-
+## Level 8: mul_comm
+```
+induction b with n hd,
+rw zero_mul,
+rw mul_zero,
+refl,
+rw mul_succ,
+rw succ_mul,
+rw hd,
+refl,
+```
 
 
