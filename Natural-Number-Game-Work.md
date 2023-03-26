@@ -383,3 +383,11 @@ rw zero_add,
 rw add_mul,
 simp,
 ```
+# **Function World**
+## Level 1: the exact tactic
+
+```
+exact h(p),
+```
+
+
