@@ -36,11 +36,33 @@ refl,
 ## Level 5: succ_eq_add_one
 
 ```
-Coming soon
+induction n with n hd,
+rw zero_add,
+rw one_eq_succ_zero,
+refl,
+rw succ_add,
+rw hd,
+refl,
 ```
 
 ## Level 6: add_right_comm
 
 ```
-Coming soon
+induction a with n hd,
+rw zero_add,
+rw zero_add,
+induction b with n hd,
+rw zero_add,
+rw add_zero,
+refl,
+rw add_succ,
+rw succ_add,
+rw hd,
+refl,
+rw succ_add,
+rw succ_add,
+rw hd,
+rw succ_add,
+rw succ_add,
+refl,
 ```
