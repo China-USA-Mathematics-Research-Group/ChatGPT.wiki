@@ -404,6 +404,7 @@ One way to get it is to use **exact**
 exact l(j(h(p))),
 ```
 The other way is about using **have** (Note: looks very natural to me, it's close to math)
+Say you have a whole bunch of sets and functions between them, and your goal is to build a certain element of a certain set. If it helps, you can build intermediate elements of other sets along the way, using the have command. have is the Lean analogue of saying "let's define an element q∈Q by…" in the middle of a calculation. It is often not logically necessary, but on the other hand it is very convenient, for example it can save on notation, or it can break proofs or calculations up into smaller steps.
 ```
 have q := h(p),
 have t: T := j(q),
