@@ -152,5 +152,22 @@ rw add_right_comm,
 refl,
 
 ```
+## Level 7: add_mul
+```
+induction a with n hd,
+rw zero_mul,
+rw zero_add,
+rw zero_add,
+refl,
+rw succ_mul,
+rw succ_add,
+rw succ_mul,
+rw hd,
+rw add_right_comm,
+refl,
+
+```
+
+
 
 
