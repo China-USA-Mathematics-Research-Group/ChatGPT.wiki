@@ -397,7 +397,7 @@ exact 3*n+4,
 ```
 ## Level 3: the have tactic
 
-This exercise reminds me about "diagram chase" in homological algebra.
+This exercise reminds me about "diagram chase" in homological algebra. I also think this could be very powerful and useful way to learn homological algebra (lots of diagrams and diagram chasing).
 One way to get it is to use **exact**
 ```
 exact l(j(h(p))),
