@@ -274,3 +274,27 @@ rw mul_assoc,
 refl,
 
 ```
+## Level 6: mul_pow
+
+I have struggled a bit at end, until I see the tip at end of level 9 of Multiplication World. The tip is to use simp.
+```
+induction n with k hd,
+rw pow_zero,
+rw pow_zero,
+rw pow_zero,
+rw one_mul,
+refl,
+rw pow_succ,
+rw hd,
+rw pow_succ,
+rw pow_succ,
+rw mul_assoc,
+rw mul_left_comm,
+rw mul_comm,
+rw mul_assoc,
+rw mul_comm,
+rw mul_comm,
+rw mul_comm,
+simp,
+
+```
