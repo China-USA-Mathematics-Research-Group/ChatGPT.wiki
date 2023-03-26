@@ -384,17 +384,22 @@ rw add_mul,
 simp,
 ```
 # **Function World**
-## Level 1: the **exact** tactic
+## Level 1: the exact tactic
 
 ```
 exact h(p),
 ```
-## Level 2: the **intro** tactic
+## Level 2: the intro tactic
 
 ```
 intro n,
 exact 3*n+4,
 ```
+## Level 2: the have tactic
 
-
-
+This exercise reminds me about "diagram chase" in homological algebra.
+One way to get it is to use **exact**
+```
+exact l(j(h(p))),
+```
+ 
