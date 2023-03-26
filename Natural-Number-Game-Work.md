@@ -95,4 +95,44 @@ rw zero_add,
 refl,
 
 ```
+## Level 3: one_mul
+```
+induction m with n hd,
+rw mul_zero,
+refl,
+rw mul_succ,
+rw hd,
+rw succ_eq_add_one,
+refl,
+```
+## Level 4: mul_add
+```
+induction b with n hd,
+rw mul_zero,
+rw add_zero,
+rw add_zero,
+refl,
+rw add_succ,
+rw mul_succ,
+rw mul_succ,
+rw hd,
+rw add_assoc,
+refl,
+
+```
+## Level 5: mul_assoc
+```
+induction c with n hd,
+rw mul_zero,
+rw mul_zero,
+rw mul_zero,
+refl,
+rw mul_succ,
+rw mul_succ,
+rw hd,
+rw mul_add,
+refl,
+
+```
+
 
