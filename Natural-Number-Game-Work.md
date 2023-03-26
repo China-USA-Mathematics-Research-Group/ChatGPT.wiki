@@ -384,10 +384,17 @@ rw add_mul,
 simp,
 ```
 # **Function World**
-## Level 1: the exact tactic
+## Level 1: the **exact** tactic
 
 ```
 exact h(p),
 ```
+## Level 2: the **intro** tactic
+
+```
+intro n,
+exact 3*n+4,
+```
+
 
 
