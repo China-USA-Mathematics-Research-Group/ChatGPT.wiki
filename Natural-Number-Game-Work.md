@@ -417,7 +417,11 @@ apply h,
 exact p,
 ```
 ## Level 5: P -> (Q -> P)
+We define an element of Hom(P,Hom(Q,P)). 
 ```
+intro p,
+intro q,
+exact p,
 
 ```
 
