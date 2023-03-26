@@ -314,6 +314,7 @@ refl,
 
 ```
 ## Level 8: add_squared
+Initially I started like this, but it hits some dead end...
 ```
 induction a with n hd,
 rw two_eq_succ_one,
@@ -359,5 +360,26 @@ rw add_succ,
 rw add_succ,
 rw succ_add,
 rw succ_add,
-
+(unfinished)
+```
+So, after using the clue from the first three lines, I tried it again and it worked.
+```
+rw two_eq_succ_one,
+rw one_eq_succ_zero,
+repeat{rw pow_succ},
+rw pow_zero,
+rw pow_zero,
+rw pow_zero,
+rw succ_mul,
+rw succ_mul,
+rw zero_mul,
+rw one_mul,
+rw one_mul,
+rw one_mul,
+rw mul_add,
+rw add_mul,
+rw add_mul,
+rw zero_add,
+rw add_mul,
+simp,
 ```
