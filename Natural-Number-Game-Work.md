@@ -419,7 +419,8 @@ apply h,
 exact p,
 ```
 ## Level 5: P -> (Q -> P)
-We define an element of Hom(P,Hom(Q,P)). 
+We define an element of Hom(P,Hom(Q,P)). Our goal is P → X for some set X=Hom(Q,P), and if our goal is to construct a function then we almost always want to use the intro tactic from level 2, Lean's version of "let p∈P be arbitrary." 
+
 ```
 intro p,
 intro q,
