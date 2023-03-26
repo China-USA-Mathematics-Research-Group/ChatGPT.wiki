@@ -45,7 +45,6 @@ rw h1,
 rw add_succ a k,
 refl,
 ```
-
 [An early attempt prove (a+b)+c=a+(b+c).pdf](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/files/11069408/My.attempt.prove.a%2Bb.%2Bc.a%2B.b%2Bc.pdf)
 
 Zheng, it looks like there's a "left addition" of zero. That suggests using rw zero_add (the above code also suggests this). 
