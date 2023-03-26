@@ -97,6 +97,17 @@ rw hd,
 refl,
 ```
 
+Compare your solution to mine:
+
+```
+induction n with k h,
+rw zero_add,
+rw one_eq_succ_zero,
+refl,
+rw succ_add k 1,
+rw h,
+refl,
+```
 ## Level 6: add_right_comm
 
 ```
