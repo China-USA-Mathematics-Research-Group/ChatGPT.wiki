@@ -178,5 +178,19 @@ rw succ_mul,
 rw hd,
 refl,
 ```
+## Level 9: mul_left_comm
+```
+induction a with n hd,
+rw zero_mul,
+rw zero_mul,
+rw mul_zero,
+refl,
+rw succ_mul,
+rw succ_mul,
+rw mul_add,
+rw hd,
+refl,
+
+```
 
 
