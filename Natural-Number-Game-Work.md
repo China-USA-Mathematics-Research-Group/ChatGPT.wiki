@@ -77,3 +77,22 @@ rw hd,
 rw add_zero,
 refl,
 ```
+## Level 2: mul_one
+```
+induction m with n hd,
+rw zero_mul,
+refl,
+induction n with n hd,
+rw one_eq_succ_zero,
+rw mul_succ,
+rw mul_zero,
+rw zero_add,
+refl,
+rw one_eq_succ_zero,
+rw mul_succ,
+rw mul_zero,
+rw zero_add,
+refl,
+
+```
+
