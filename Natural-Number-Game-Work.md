@@ -62,6 +62,28 @@ rw succ_add,
 refl,
 ```
 
+Here was my initial attempt: 
+
+```
+1 induction a with k h,
+2 rw zero_add,
+3 rw add_zero,
+4 refl,
+5 rw succ_add k b,
+6 rw add_succ b k,
+```
+This resulted in the goal **succ (k + b) = succ (b + k)**. However, we haven't proved commutativity yet (in fact, that's what we're trying to prove, so I revised my work as follows (note that line 6 is added, applying the hypothesis statement). This yields the goal **succ (b + k) = succ (b + k)** which is true by virtue of reflexivity.
+
+```
+1 induction a with k h,
+2 rw zero_add,
+3 rw add_zero,
+4 refl,
+5 rw succ_add k b,
+6 rw h,
+7 rw add_succ b k,
+8 refl,
+```
 
 ## Level 5: succ_eq_add_one
 
