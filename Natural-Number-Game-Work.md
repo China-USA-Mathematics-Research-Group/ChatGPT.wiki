@@ -298,8 +298,8 @@ rw mul_comm,
 simp,
 
 ```
-## Level 8: add_squared
 
+## Level 7: pow_pow
 ```
 induction n with k hd,
 rw pow_zero,
@@ -313,7 +313,7 @@ rw pow_add,
 refl,
 
 ```
-## Level 7: pow_pow
+## Level 8: add_squared
 ```
 induction a with n hd,
 rw two_eq_succ_one,
