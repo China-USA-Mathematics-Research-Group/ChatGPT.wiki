@@ -1,4 +1,35 @@
 # **Addition World**
+## Level 1: the induction tactic
+
+```
+induction n with d hd,
+rw add_zero,
+refl,
+rw add_succ,
+rw hd,
+refl,
+
+
+```
+
+## Level 2: add_assoc
+
+```
+induction c with n hd,
+rw add_zero,
+rw add_zero,
+refl,
+rw add_succ,
+rw add_succ,
+rw add_succ,
+rw hd,
+refl,
+
+```
+
+
+
+
 ## Level 3: succ_add
 
 The trickiest thing about this proof (for me) was to remember to invoke induction. Also, it's important to understand how parameter passing works with the **add_succ** function. Recall **add_succ** takes two parameters, _a_ and _b_---for example **rw add_succ a,b** will rewrite **a + succ b** as **succ(a+b)**.
