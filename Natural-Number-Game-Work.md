@@ -298,3 +298,18 @@ rw mul_comm,
 simp,
 
 ```
+## Level 7: pow_pow
+
+```
+induction n with k hd,
+rw pow_zero,
+rw mul_zero,
+rw pow_zero,
+refl,
+rw pow_succ,
+rw hd,
+rw mul_succ,
+rw pow_add,
+refl,
+
+```
