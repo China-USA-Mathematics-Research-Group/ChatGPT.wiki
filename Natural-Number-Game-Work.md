@@ -230,4 +230,20 @@ refl,
 rw pow_zero,
 refl,
 ```
+## Level 2: zero_pow_succ
 
+```
+rw pow_succ,
+rw mul_zero,
+refl,
+```
+## Level 3: pow_one
+
+```
+rw one_eq_succ_zero,
+rw pow_succ,
+rw pow_zero,
+rw one_mul,
+refl,
+
+```
