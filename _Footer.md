@@ -1,0 +1,1 @@
+Compare our solutions to those found at [Adyavanapalli's Solutions](https://github.com/adyavanapalli/natural-number-game-solutions)
