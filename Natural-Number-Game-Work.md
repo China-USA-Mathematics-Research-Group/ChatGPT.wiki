@@ -134,5 +134,23 @@ rw mul_add,
 refl,
 
 ```
+## Level 6: succ_mul
+```
+induction b with n hd,
+rw mul_zero,
+rw mul_zero,
+rw zero_add,
+refl,
+rw mul_succ,
+rw hd,
+rw mul_succ,
+rw add_succ,
+rw add_succ,
+rw add_comm,
+rw add_comm,
+rw add_right_comm,
+refl,
+
+```
 
 
