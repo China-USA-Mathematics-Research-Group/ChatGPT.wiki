@@ -84,7 +84,7 @@ This resulted in the goal **succ (k + b) = succ (b + k)**. However, we haven't p
 7 rw add_succ b k,
 8 refl,
 ```
-
+It's interesting to note that our proofs are equivalent, but the steps are NOT written in the same order. I'm interested in finding a hypothesis that can be proved in two distinctly different ways, with different steps and justifications.
 ## Level 5: succ_eq_add_one
 
 ```
