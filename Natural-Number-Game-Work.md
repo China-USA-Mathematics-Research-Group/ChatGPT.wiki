@@ -108,6 +108,8 @@ rw succ_add k 1,
 rw h,
 refl,
 ```
+
+Note that the proofs are identical other than names of variables. I wonder if this is the ONLY proof that works.
 ## Level 6: add_right_comm
 
 ```
