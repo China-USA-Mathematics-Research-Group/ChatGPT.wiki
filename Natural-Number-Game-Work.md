@@ -395,11 +395,17 @@ exact h(p),
 intro n,
 exact 3*n+4,
 ```
-## Level 2: the have tactic
+## Level 3: the have tactic
 
 This exercise reminds me about "diagram chase" in homological algebra.
 One way to get it is to use **exact**
 ```
 exact l(j(h(p))),
 ```
- 
+The other way is about using **have** (Note: looks very natural to me, it's close to math)
+```
+have q := h(p),
+have t: T := j(q),
+have u: U := l(t),
+exact u,
+```
