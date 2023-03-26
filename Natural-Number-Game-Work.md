@@ -247,3 +247,30 @@ rw one_mul,
 refl,
 
 ```
+## Level 4: one_pow
+
+```
+induction m with n hd,
+rw pow_zero,
+refl,
+rw pow_succ,
+rw hd,
+rw one_mul,
+refl,
+```
+## Level 5: pow_add
+
+```
+induction n with k hd,
+rw pow_zero,
+rw add_zero,
+rw mul_one,
+refl,
+rw pow_succ,
+rw add_succ,
+rw pow_succ,
+rw hd,
+rw mul_assoc,
+refl,
+
+```
