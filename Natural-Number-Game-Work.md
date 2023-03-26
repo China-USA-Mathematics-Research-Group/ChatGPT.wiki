@@ -66,3 +66,14 @@ rw succ_add,
 rw succ_add,
 refl,
 ```
+# **Multiplication World**
+## Level 1: zero_mul
+```
+induction m with n hd,
+rw mul_zero,
+refl,
+rw mul_succ,
+rw hd,
+rw add_zero,
+refl,
+```
