@@ -223,5 +223,11 @@ rw hd,
 refl,
 
 ```
+# **Power World**
+## Level 1: zero_pow_zero
 
+```
+rw pow_zero,
+refl,
+```
 
