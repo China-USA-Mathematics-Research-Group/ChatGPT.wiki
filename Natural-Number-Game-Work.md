@@ -385,11 +385,12 @@ simp,
 ```
 # **Function World**
 ## Level 1: the exact tactic
-
+In this situation, we have sets P and Q (but Lean calls them types), and an element p of P (written p : P but meaning p∈P). We also have a function h from P to Q, and our goal is to construct an element of the set Q. It's clear what to do mathematically to solve this goal -- we can make an element of Q by applying the function h to the element p. But how to do it in Lean? There are at least two ways to explain this idea to Lean, and here we will learn about one of them, namely the method which uses the exact tactic.
 ```
 exact h(p),
 ```
 ## Level 2: the intro tactic
+To define a function X→Y we need to choose an arbitrary element x∈X and then, perhaps using x, make an element of Y. The Lean tactic for "let x∈X be arbitrary" is intro x. If your goal is P → Q then intro p will make progress.
 
 ```
 intro n,
