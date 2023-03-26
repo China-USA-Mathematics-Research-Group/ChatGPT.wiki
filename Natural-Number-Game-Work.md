@@ -397,7 +397,7 @@ exact 3*n+4,
 ```
 ## Level 3: the have tactic
 
-This exercise reminds me about "diagram chase" in homological algebra. I also think this could be very powerful and useful way to learn homological algebra (lots of diagrams and diagram chasing). Indeed, we can see the "maze"! The feeling (rather: various thinking paths) we get in the addition, multiplication world by using just a few tactics to prove things like (a+b)^2 = a^2+b^2+2*a*b now it's turn into a different representation (like the diagram) to reach the goal is perhaps not much different!
+This exercise reminds me about "diagram chase" in homological algebra. I also think this could be very powerful and useful way to learn homological algebra (lots of diagrams and diagram chasing). Indeed, we can see the "maze"! The feeling (rather: various thinking paths) we get in the addition, multiplication world by using just a few tactics (induction, rw, refl) to prove things like (a+b)^2 = a^2+b^2+2*a*b now it's turn into a different representation (like the diagram) to reach the goal is perhaps not much different!(See Level 4 also, where we reverse the arrows) 
 One way to get it is to use **exact**
 ```
 exact l(j(h(p))),
@@ -410,4 +410,10 @@ have u: U := l(t),
 exact u,
 ```
 ## Level 4: the apply tactic
+```
+apply l,
+apply j,
+apply h,
+exact p,
+```
 
