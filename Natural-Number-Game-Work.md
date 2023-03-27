@@ -467,9 +467,11 @@ Whatever the sets P,Q,R are, we make an element of Hom(Hom(P,Hom(Q,R)),Hom(Hom(P
 intro f,
 intro h,
 intro p,
+
 apply f,
 exact p,
 apply h,
 exact p,
 
 ```
+It takes some steps to understand what each tactic does. First, we break the implication -> (or Hom) into small steps. "intro f" 
