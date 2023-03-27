@@ -481,6 +481,7 @@ First, we break the implication -> (or Hom) into small steps (to understand what
 [Note also once we do "intro h", the f changes to: P -> Q -> R as keeps the domain of f.]
 3) "intro p" breaks the target in 2), that is Hom(P,R), as p: P -> R (or mathematically p as an element in Hom(P,R)). 
 [Note that once we do "intro p", the h changes to: P -> Q as keeps the domain of h.]
+---If we understand how these steps work, it's easy now to do level 7 below. 
 
 Now, we do "apply f" (it will be helpful to review "level 4: the apply tactic" to see how **apply** works).
 What happens? Now it changes to 2 goals: 
@@ -492,3 +493,14 @@ To solve goal 1, we use "exact p" since p is now in P.
 To solve goal 2, we use "apply h" since h: P -> Q, so that reverse arrow back to P, p: P -> P
 we can then "exact p" to finish the goal. 
 
+## Level 7: (P -> Q) -> ((Q -> F) -> (P -> F))
+Whatever the sets P,Q,R are, we make an element of Hom(Hom(P,Q),Hom((Hom(Q,F),Hom(P,F))).
+```
+intro f,
+intro g,
+intro h,
+apply g,
+apply f,
+exact h,
+
+```
