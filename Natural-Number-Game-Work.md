@@ -504,3 +504,13 @@ apply f,
 exact h,
 
 ```
+## Level 8: (P -> Q) -> ((Q -> empty) -> (P -> empty))
+Whatever the sets P and Q are, we make an element of Hom(Hom(P,Q),Hom(Hom(Q,empty),Hom(P,empty))).
+```
+intros f h p,
+apply h,
+apply f,
+exact p,
+
+```
+
