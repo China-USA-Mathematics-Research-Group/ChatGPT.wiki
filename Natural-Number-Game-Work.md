@@ -461,4 +461,15 @@ intro q,
 exact p,
 
 ```
+## Level 6: (P -> (Q -> P)) -> ((P -> Q) -> (P -> R))
+Whatever the sets P,Q,R are, we make an element of Hom(Hom(P,Hom(Q,R)),Hom(Hom(P,Q),Hom(P,R))).
+```
+intro f,
+intro h,
+intro p,
+apply f,
+exact p,
+apply h,
+exact p,
 
+```
