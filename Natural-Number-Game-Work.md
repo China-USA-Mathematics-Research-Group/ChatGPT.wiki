@@ -474,4 +474,20 @@ apply h,
 exact p,
 
 ```
-It takes some steps to understand what each tactic does. First, we break the implication -> (or Hom) into small steps. "intro f" 
+It takes me some steps and efforts to understand what each tactic does. 
+First, we break the implication -> (or Hom) into small steps (to understand what each "intro ??" does) 
+1) "intro f" breaks the first one, f: Hom(P,Hom(Q,R)) -> Hom(Hom(P,Q),Hom(P,R))
+2) "intro h" breaks the target in 1), that is Hom(Hom(P,Q),Hom(P,R)), as h: Hom(P,Q) -> Hom(P,R)
+[Note also once we do "intro h", the f changes to: P -> Q -> R as keeps the domain of f.]
+3) "intro p" breaks the target in 2), that is Hom(P,R), as p: P -> R (or mathematically p as an element in Hom(P,R)). 
+[Note that once we do "intro p", the h changes to: P -> Q as keeps the domain of h.]
+
+Now, we do "apply f" (it will be helpful to review "level 4: the apply tactic" to see how **apply** works).
+What happens? Now it changes to 2 goals: 
+Goal 1: p: P -> P
+Goal 2: p: P -> Q
+
+To solve goal 1, we use "exact p" since p is now in P.
+To solve goal 2, we use "apply h" since h: P -> Q, so that reverse arrow back to P, p: P -> P
+we can then "exact p" to finish the goal. 
+
