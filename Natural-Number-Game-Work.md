@@ -486,6 +486,7 @@ Now, we do "apply f" (it will be helpful to review "level 4: the apply tactic" t
 What happens? Now it changes to 2 goals: 
 Goal 1: p: P -> P
 Goal 2: p: P -> Q
+I don't find use "apply f" this step immediately obviously, but one thinks the options we have, to use "apply" tactic, since we have p: P -> R with R at end, we have only one choice here to do "apply f". 
 
 To solve goal 1, we use "exact p" since p is now in P.
 To solve goal 2, we use "apply h" since h: P -> Q, so that reverse arrow back to P, p: P -> P
