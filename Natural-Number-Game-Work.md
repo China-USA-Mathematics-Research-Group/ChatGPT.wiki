@@ -513,6 +513,16 @@ apply f,
 exact p,
 
 ```
-## Level 9: a big maze
-
-
+## Level 9: a big maze 
+Interesting diagram chase!
+```
+intro f16,
+apply f15,
+apply f11,
+apply f9,
+apply f8,
+apply f5,
+apply f2,
+apply f1,
+apply f16,
+```
