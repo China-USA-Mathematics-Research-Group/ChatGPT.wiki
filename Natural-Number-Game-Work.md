@@ -676,4 +676,9 @@ apply hpq.2,
 apply hqr.2,
 exact r,
 ```
-
+## Level 6: Or, and the left and right tactics
+```
+intro f,
+right,
+exact f,
+```
