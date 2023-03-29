@@ -549,7 +549,14 @@ exact p,
 ```
 ## Level 3: have
 
-We should compare this level (as well as levels 1 and 2) with the corresponding levels in function world. Now arrows represent implications (proofs) and sets represent propositions. 
+We should compare this level (as well as levels 1 and 2, 4) with the corresponding levels in function world. Now arrows represent implications (proofs) and sets represent propositions. 
 ```
 exact l(j(h(p))),
+```
+## Level 4: apply
+```
+apply l,
+apply j,
+apply h,
+exact p,
 ```
