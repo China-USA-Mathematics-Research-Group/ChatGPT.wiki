@@ -732,3 +732,28 @@ exfalso,
 apply q,
 exact p,
 ```
+
+## Level 10: the law of the excluded middle
+
+I tried the following, but couldn't finish it...
+```
+intro f,
+intro g,
+rw not_iff_imp_false at f,
+rw not_iff_imp_false at f,
+exfalso,
+apply f,
+intro h,
+apply f,
+intro k,
+apply f,
+exfalso,
+apply f,
+(unfinished) 
+```
+
+Then I realize, after reading the notes above, "the tools you have are not sufficient to continue". Use **by_cases** instead.
+```
+by_cases p: P; by_cases q: Q,
+repeat{cc},
+```
