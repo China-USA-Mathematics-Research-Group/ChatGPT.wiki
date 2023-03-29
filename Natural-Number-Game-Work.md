@@ -691,3 +691,35 @@ exact p,
 left,
 exact q,
 ```
+## Level 8: and_or_distrib_left
+
+We know that x(y+z)=xy+xz for numbers, and this is called distributivity of multiplication over addition. The same is true for ∧ and ∨ -- in fact ∧ distributes over ∨ and ∨ distributes over ∧. 
+
+```
+split,
+intro f,
+cases f with p qr,
+cases qr with q r,
+left,
+split,
+exact p,
+exact q,
+right,
+split,
+exact p,
+exact r,
+intro f,
+split,
+cases f with pq pr,
+cases pq with p q,
+exact p,
+cases pr with p r,
+exact p,
+cases f with pq pr,
+cases pq with p q,
+left,
+exact q,
+cases pr with p r,
+right,
+exact r,
+```
