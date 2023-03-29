@@ -627,3 +627,36 @@ split,
 exact q,
 exact p,
 ```
+## Level 3: and_trans
+
+```
+intro f,
+intro g,
+split,
+cases g with q r,
+cases f with p q,
+exact p,
+cases f with p q,
+cases g with q r,
+exact r,
+
+```
+## Level 4: iff_trans
+
+```
+intro f,
+cases f with fpq fqp,
+intro g,
+cases g with gqr grq,
+split,
+intro h,
+apply gqr,
+apply fpq,
+exact h,
+intro h,
+apply fqp,
+apply fpq,
+apply fqp,
+apply grq,
+exact h,
+```
