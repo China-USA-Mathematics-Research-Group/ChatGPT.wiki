@@ -757,3 +757,11 @@ Then I realize, after reading the notes above, "the tools you have are not suffi
 by_cases p: P; by_cases q: Q,
 repeat{cc},
 ```
+# **Advanced Addition World**
+## Level 1: succ_inj. A function
+
+```
+
+
+
+```
