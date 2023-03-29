@@ -526,3 +526,12 @@ apply f2,
 apply f1,
 apply f16,
 ```
+
+# **Proposition World**
+## Level 1: the exact tactic
+In Lean, Propositions, like sets, are types, and proofs, like elements of sets, are terms.
+We're going to learn about manipulating propositions and proofs. Fortunately, we don't need to learn a bunch of new tactics -- the ones we just learnt (exact, intro, have, apply) will be perfect.
+
+```
+exact h(p),
+```
