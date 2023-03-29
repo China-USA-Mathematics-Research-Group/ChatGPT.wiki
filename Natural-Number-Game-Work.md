@@ -549,7 +549,7 @@ exact p,
 ```
 ## Level 3: have
 
-We should compare this level (as well as other levels like levels 1, 2, and 4) with the corresponding levels in function world. Now arrows represent implications (proofs) and sets represent propositions. 
+We should compare this level (as well as other levels 1, 2, ..., 8) with the corresponding levels in function world. Now arrows represent implications (proofs) and sets represent propositions. 
 ```
 exact l(j(h(p))),
 ```
@@ -601,4 +601,12 @@ intro h,
 apply g,
 apply f,
 exact h,
+```
+
+## Level 9: a big maze
+Lean's "congruence closure" tactic cc is good at mazes. 
+Easiest puzzle!
+```
+cc,
+
 ```
