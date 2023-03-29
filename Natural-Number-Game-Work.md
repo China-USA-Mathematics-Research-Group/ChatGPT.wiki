@@ -610,3 +610,11 @@ Easiest puzzle!
 cc,
 
 ```
+# **Advanced Proposition World**
+## Level 1: the split tactic
+If P and Q are true, then P ∧ Q is true.
+```
+split,
+exact p,
+exact q,
+```
