@@ -682,3 +682,12 @@ intro f,
 right,
 exact f,
 ```
+## Level 7: or_symm
+```
+intro f,
+cases f with p q,
+right,
+exact p,
+left,
+exact q,
+```
