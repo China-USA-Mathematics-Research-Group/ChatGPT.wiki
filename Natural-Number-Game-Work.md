@@ -618,3 +618,12 @@ split,
 exact p,
 exact q,
 ```
+## Level 2: the cases tactic
+
+```
+intro h,
+cases h with p q,
+split,
+exact q,
+exact p,
+```
