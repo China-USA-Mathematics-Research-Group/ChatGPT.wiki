@@ -547,4 +547,9 @@ We will stick with the convention of capital letters for propositions and small 
 intro p,
 exact p,
 ```
+## Level 3: have
 
+We should compare this level (as well as levels 1 and 2) with the corresponding levels in function world. Now arrows represent implications (proofs) and sets represent propositions. 
+```
+exact l(j(h(p))),
+```
