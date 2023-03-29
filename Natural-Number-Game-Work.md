@@ -535,3 +535,16 @@ We're going to learn about manipulating propositions and proofs. Fortunately, we
 ```
 exact h(p),
 ```
+## Level 2: intro
+
+To define an implication P⟹Q we need to choose an arbitrary proof p:P of P and then, perhaps using p, construct a proof of Q. The Lean way to say "let's assume P is true" is **intro p**, i.e., "let's assume we have a proof of P".
+If your goal is to prove P → Q (i.e. that P⟹Q) then intro p, meaning "assume p is a proof of P", will make progress.
+To solve the goal below, you have to come up with a function from P (thought of as the set of proofs of 
+P!) to itself. 
+We will stick with the convention of capital letters for propositions and small letters for proofs.
+
+```
+intro p,
+exact p,
+```
+
