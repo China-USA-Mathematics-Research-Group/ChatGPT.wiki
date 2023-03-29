@@ -723,3 +723,12 @@ cases pr with p r,
 right,
 exact r,
 ```
+## Level 9: exfalso and proof by contradication 
+```
+intro h,
+rw not_iff_imp_false at h,
+cases h with p q,
+exfalso,
+apply q,
+exact p,
+```
