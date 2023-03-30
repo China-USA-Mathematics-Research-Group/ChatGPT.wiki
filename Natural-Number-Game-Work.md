@@ -772,3 +772,12 @@ rw succ_eq_add_one,
 
 ```
 This is another hard one for me. I tried **rw succ_eq_add_one**, hope to rewrite the succ(a) or succ(b), but doesn't work. Directly apply **succ_inj** or **rw succ_inj** don't work either.
+So I revisit the levels in function, and thought about using **have**, but after a few tries, it didn't work out.
+I used the helps from the available solution. This is a level I think I should revisit back again later, at least try to use **apply**, but I don't quite see how to use it yet.
+```
+have h := succ_inj(hs),
+exact h,
+```
+Question: Why/how does **have** works in the first line of the solution?
+
+## Level 2: 
