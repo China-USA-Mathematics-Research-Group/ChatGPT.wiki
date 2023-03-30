@@ -835,4 +835,16 @@ rw add_succ at f,
 rw add_succ at f,
 (unfinished)
 ```
-
+Here is 
+```
+intro f,
+induction t with n f_1,
+rw add_zero at f,
+rw add_zero at f,
+exact f,
+rw add_succ at f,
+rw add_succ at f,
+have f_2 := succ_inj(f),
+have f_3 := f_1(f_2),
+exact f_3,
+```
