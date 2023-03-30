@@ -780,4 +780,17 @@ exact h,
 ```
 Question: Why/how does **have** works in the first line of the solution?
 
-## Level 2: 
+## Level 2: succ_succ_inj
+```
+have h_1 := succ_inj(h),
+have h_2 := succ_inj(h_1),
+exact h_2,
+```
+Other solutions are provided by the authors.
+```
+apply succ_inj,
+apply succ_inj,
+exact h,
+```
+
+
