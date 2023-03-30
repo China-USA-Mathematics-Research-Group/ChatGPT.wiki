@@ -760,6 +760,7 @@ repeat{cc},
 # **Advanced Addition World**
 ## Level 1: succ_inj. A function
 
+Let's finally learn how to use succ_inj. You should know a couple of ways to prove the below -- one directly using an exact, and one which uses an apply first. But either way you'll need to use succ_inj. You can rewrite proofs of equalities. If h : A = B then rw h changes As to Bs. 
 ```
 
 
