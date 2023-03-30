@@ -792,5 +792,13 @@ apply succ_inj,
 apply succ_inj,
 exact h,
 ```
+OR:
+```
+apply succ_inj,
+exact succ_inj(h),
+```
 
-
+OR: 
+```
+exact succ_inj(succ_inj(h)),
+```
