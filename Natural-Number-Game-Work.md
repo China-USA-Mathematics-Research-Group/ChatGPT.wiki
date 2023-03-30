@@ -771,3 +771,4 @@ rw succ_eq_add_one,
 
 
 ```
+This is another hard one for me. I tried **rw succ_eq_add_one**, hope to rewrite the succ(a) or succ(b), but doesn't work. Directly apply **succ_inj** or **rw succ_inj** don't work either.
