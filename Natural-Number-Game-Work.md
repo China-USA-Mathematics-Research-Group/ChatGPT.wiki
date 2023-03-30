@@ -806,3 +806,9 @@ After seeing this last solution, I did the level 1 again, here it is:
 ```
 exact succ_inj(hs),
 ```
+## Level 3: succ_eq_succ_of_eq
+```
+intro f,
+rw f,
+refl,
+```
