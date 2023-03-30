@@ -812,3 +812,11 @@ intro f,
 rw f,
 refl,
 ```
+## Level 4: eq_iff_succ_eq_succ
+
+Here is an iff goal. You can split it into two goals (the implications in both directions) using the **split** tactic, which is how you're going to have to start.
+```
+split,
+exact succ_inj,
+exact succ_eq_succ_of_eq,
+```
