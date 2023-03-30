@@ -820,3 +820,19 @@ split,
 exact succ_inj,
 exact succ_eq_succ_of_eq,
 ```
+
+## Level 5: add_right_cancel
+Don't forget that rw add_zero at h can be used to do rewriting of hypotheses rather than the goal.
+I got stuck at this: 
+
+```
+intro f,
+induction t with n f,
+rw add_zero at f,
+rw add_zero at f,
+exact f,
+rw add_succ at f,
+rw add_succ at f,
+(unfinished)
+```
+
