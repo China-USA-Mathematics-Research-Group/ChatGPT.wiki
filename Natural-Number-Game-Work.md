@@ -802,3 +802,7 @@ OR:
 ```
 exact succ_inj(succ_inj(h)),
 ```
+After seeing this last solution, I did the level 1 again, here it is:
+```
+exact succ_inj(hs),
+```
