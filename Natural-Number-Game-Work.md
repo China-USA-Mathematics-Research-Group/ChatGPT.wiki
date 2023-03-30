@@ -835,7 +835,7 @@ rw add_succ at f,
 rw add_succ at f,
 (unfinished)
 ```
-Here is 
+Here is the rest of how to finish, the issue is the last two lines. I didn't realize that.
 ```
 intro f,
 induction t with n f_1,
