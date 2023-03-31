@@ -953,7 +953,8 @@ case mynat.succ
 k : mynat,
 n : k ≠ k + 1
 ⊢ k + 1 ≠ k + 1 + 1
-Below is the solution by 
+
+Below is the solution by [Adyavanapalli](https://github.com/adyavanapalli/natural-number-game-solutions)
 ```
 cases n with k,
 exact zero_ne_succ 0,
