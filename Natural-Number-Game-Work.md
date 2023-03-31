@@ -897,3 +897,12 @@ have f_2 := succ_inj(f),
 have f_3 := f_1(f_2),
 exact f_3,
 ```
+
+## Level 9: succ_ne_zero
+
+The symmetry tactic will turn any goal of the form R x y into R y x, if R is a symmetric binary relation (for example = or ≠). In particular, you can prove succ_ne_zero below by first using symmetry and then exact zero_ne_succ a.
+
+```
+symmetry,
+exact zero_ne_succ a,
+```
