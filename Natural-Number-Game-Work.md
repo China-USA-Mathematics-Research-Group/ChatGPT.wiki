@@ -919,3 +919,17 @@ have h_1 := succ_ne_zero(a+d),
 have h_2 := h_1(H),
 exact h_2,
 ```
+## Level 11: add_right_eq_zero
+
+```
+intro H,
+cases a with d,
+refl,
+rw succ_add at H,
+exfalso,
+have h_1 := succ_ne_zero(d+b),
+have h_2 := h_1(H),
+exact h_2,
+
+```
+
