@@ -953,4 +953,16 @@ case mynat.succ
 k : mynat,
 n : k ≠ k + 1
 ⊢ k + 1 ≠ k + 1 + 1
-
+Below is the solution by 
+```
+cases n with k,
+exact zero_ne_succ 0,
+intro h_1,
+have h_2 := succ_inj(h_1),
+symmetry at h_2,
+rw succ_eq_add_one at h_2,
+have h_3 := eq_zero_of_add_right_eq_self(h_2),
+rw one_eq_succ_zero at h_3,
+apply succ_ne_zero 0,
+exact h_3,
+```
