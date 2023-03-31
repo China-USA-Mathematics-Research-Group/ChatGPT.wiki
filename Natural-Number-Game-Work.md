@@ -863,5 +863,23 @@ have f_2 := succ_inj(f),
 have f_3 := f_1(f_2),
 exact f_3,
 ```
+## Level 7: add_right_cancel_iff
 
-
+It's sometimes convenient to have the "if and only if" version of theorems like add_right_cancel. Remember that you can use split to split an ↔ goal into the → goal and the ← goal.
+exact add_right_cancel _ _ _ means "let Lean figure out the missing inputs"
+```
+split,
+intro f,
+induction t with n f_1,
+rw add_zero at f,
+rw add_zero at f,
+exact f,
+rw add_succ at f,
+rw add_succ at f,
+have f_2 := succ_inj(f),
+have f_3 := f_1(f_2),
+exact f_3,
+intro f,
+rw f,
+refl,
+```
