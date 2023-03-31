@@ -849,4 +849,19 @@ have f_3 := f_1(f_2),
 exact f_3,
 ```
 
+## Level 6: add_left_cancel
+
+```
+intro f,
+induction t with n f_1,
+rw zero_add at f,
+rw zero_add at f,
+exact f,
+rw succ_add at f,
+rw succ_add at f,
+have f_2 := succ_inj(f),
+have f_3 := f_1(f_2),
+exact f_3,
+```
+
 
