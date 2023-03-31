@@ -7,5 +7,5 @@ Welcome to the ChatGPT wiki! You can look to the right to see various pages to e
 * [Proposition World](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/wiki/Natural-Number-Game-Work#proposition-world)
 * [Advanced Proposition World](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/wiki/Natural-Number-Game-Work#advanced-proposition-world)
 * [Advanced Addition World](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/wiki/Natural-Number-Game-Work#advanced-addition-world)
-* Advanced Multiplication World
+* [Advanced Multiplication World](https://github.com/China-USA-Mathematics-Research-Group/ChatGPT/wiki/Natural-Number-Game-Work#advanced-multiplication-world)
 * Inequality World
