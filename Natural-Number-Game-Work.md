@@ -953,3 +953,4 @@ case mynat.succ
 k : mynat,
 n : k ≠ k + 1
 ⊢ k + 1 ≠ k + 1 + 1
+
