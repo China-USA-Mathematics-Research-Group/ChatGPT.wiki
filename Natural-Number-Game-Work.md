@@ -850,7 +850,7 @@ exact f_3,
 ```
 
 ## Level 6: add_left_cancel
-
+The theorem add_left_cancel is the theorem that you can cancel on the left when you're doing addition -- if t + a = t + b then a = b. There is a three-line proof which ends in exact add_right_cancel a t b (or even exact add_right_cancel _ _ _); this strategy involves changing the goal to the statement of add_right_cancel somehow.---I have not done this way yet, but I simply did it in a similar way as level 5.
 ```
 intro f,
 induction t with n f_1,
