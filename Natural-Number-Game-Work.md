@@ -906,3 +906,16 @@ The symmetry tactic will turn any goal of the form R x y into R y x, if R is a s
 symmetry,
 exact zero_ne_succ a,
 ```
+## Level 10: add_left_eq_zero
+
+I have some hard time with this level. Especially after **exfalso**, I have no idea how to proceed. 
+
+```
+cases b with d,
+refl,
+rw add_succ at H,
+exfalso,
+have h_1 := succ_ne_zero(a+d),
+have h_2 := h_1(H),
+exact h_2,
+```
