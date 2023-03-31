@@ -940,6 +940,7 @@ refl,
 ```
 ## Level 13: ne_succ_self
 This is another difficult one for me. I get to this point and lost a bit...
+
 ```
 induction n with k n,
 exact zero_ne_succ zero,
@@ -948,3 +949,7 @@ rw succ_eq_add_one,
 rw succ_eq_add_one at n,
 (unfinished) 
 ```
+case mynat.succ
+k : mynat,
+n : k ≠ k + 1
+⊢ k + 1 ≠ k + 1 + 1
