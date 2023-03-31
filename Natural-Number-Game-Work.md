@@ -932,4 +932,19 @@ have h_2 := h_1(H),
 exact h_2,
 
 ```
+## Level 12: add_one_eq_succ
 
+```
+rw succ_eq_add_one, 
+refl,
+```
+## Level 13: ne_succ_self
+This is another difficult one for me. I get to this point and lost a bit...
+```
+induction n with k n,
+exact zero_ne_succ zero,
+rw succ_eq_add_one,
+rw succ_eq_add_one,
+rw succ_eq_add_one at n,
+(unfinished) 
+```
