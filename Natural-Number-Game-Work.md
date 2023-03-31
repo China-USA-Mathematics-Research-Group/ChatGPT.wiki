@@ -975,6 +975,7 @@ Recall that if b : mynat is a hypothesis and you do cases b with n, your one goa
 
 2) if hab : succ (3 * x + 2 * y + 1) = 0 is a hypothesis and your goal is ⊢ false, then exact succ_ne_zero _ hab will solve the goal, because Lean will figure out that _ is supposed to be 3 * x + 2 * y + 1.
 
+Theorem. The product of two non-zero natural numbers is non-zero.
 ```
 
 
