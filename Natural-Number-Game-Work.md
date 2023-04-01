@@ -1052,3 +1052,30 @@ k : mynat,
 f : succ k ≠ 0,
 h : succ k * succ n = 0
 ⊢ succ n = 0
+
+Finally, I figured it out!!!
+```
+cases b with n,
+intro h,
+intro f,
+intro g,
+cases a with k,
+rw zero_mul at g,
+have g_1 := f(g),
+exact g_1,
+rw mul_zero at g,
+have g_1 := f(g),
+exact g_1,
+intro f,
+intro g,
+intro h,
+apply g,
+cases a with k,
+rw zero_mul at h,
+have g_1 := f(h),
+exfalso,
+exact g_1,
+rw succ_mul at h,
+rw add_comm at h,
+exact add_right_eq_zero(h),
+```
