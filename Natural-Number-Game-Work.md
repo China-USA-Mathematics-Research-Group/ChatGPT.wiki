@@ -1023,6 +1023,28 @@ h : a * succ n = 0
 ⊢ false
 
 After some more tries, I get to:
+```
+cases b with n,
+intro h,
+intro f,
+intro g,
+cases a with k,
+rw zero_mul at g,
+have g_1 := f(g),
+exact g_1,
+rw mul_zero at g,
+have g_1 := f(g),
+exact g_1,
+intro f,
+intro g,
+intro h,
+apply g,
+cases a with k,
+rw zero_mul at h,
+have g_1 := f(h),
+exfalso,
+exact g_1,
+```
 case mynat.succ
 n : mynat,
 g : succ n ≠ 0,
