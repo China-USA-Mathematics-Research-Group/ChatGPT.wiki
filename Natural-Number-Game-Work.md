@@ -990,3 +990,9 @@ rw zero_mul at g,
 f h : 0 ≠ 0,
 g : 0 = 0
 ⊢ false
+
+So I reviewed the level 10 in the Advanced Addition World, find the following helpful:
+```
+have g_1 := f(g),
+exact g_1,
+```
