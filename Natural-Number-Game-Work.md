@@ -996,3 +996,28 @@ So I reviewed the level 10 in the Advanced Addition World, find the following he
 have g_1 := f(g),
 exact g_1,
 ```
+Keep trying, I get this far: 
+```
+cases b with n,
+intro h,
+intro f,
+intro g,
+cases a with k,
+rw zero_mul at g,
+have g_1 := f(g),
+exact g_1,
+rw mul_zero at g,
+have g_1 := f(g),
+exact g_1,
+intro f,
+intro g,
+intro h,
+rw mul_succ at h,
+(unfinished)
+```
+case mynat.succ
+a n : mynat,
+f : a ≠ 0,
+g : succ n ≠ 0,
+h : a * succ n = 0
+⊢ false
