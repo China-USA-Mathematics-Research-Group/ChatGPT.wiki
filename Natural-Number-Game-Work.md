@@ -1079,3 +1079,25 @@ rw succ_mul at h,
 rw add_comm at h,
 exact add_right_eq_zero(h),
 ```
+## Level 2: eq_zero_or_eq_zero_of_mul_eq_zero
+
+I first did this: 
+```
+left,
+cases b with n,
+cases a with m,
+refl,
+(unfinished)
+```
+It gives:
+2 goals
+case mynat.succ
+m : mynat,
+h : succ m * 0 = 0
+⊢ succ m = 0
+ 
+case mynat.succ
+a n : mynat,
+h : a * succ n = 0
+⊢ a = 0
+
