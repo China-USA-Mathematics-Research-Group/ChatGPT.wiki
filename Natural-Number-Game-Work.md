@@ -1021,3 +1021,12 @@ f : a ≠ 0,
 g : succ n ≠ 0,
 h : a * succ n = 0
 ⊢ false
+
+After some more tries, I get to:
+case mynat.succ
+n : mynat,
+g : succ n ≠ 0,
+k : mynat,
+f : succ k ≠ 0,
+h : succ k * succ n = 0
+⊢ succ n = 0
