@@ -1416,4 +1416,17 @@ rw mul_succ at h_1,
 have h_2 := hd(b),
 exact h_2(h_1),
 ```
+# **Inequality World**
+## Level 1: the use tactic
 
+If you really want to change an a ≤ b to ∃ c, b = a + c then you can do so with rw le_iff_exists_add:
+
+le_iff_exists_add (a b : mynat) :
+  a ≤ b ↔ ∃ (c : mynat), b = a + c
+But because a ≤ b is defined as ∃ (c : mynat), b = a + c, you do not need to rw le_iff_exists_add, you can just pretend when you see a ≤ b that it says ∃ (c : mynat), b = a + c. 
+
+A new construction like ∃ means that we need to learn how to manipulate it. There are two situations. Firstly we need to know how to solve a goal of the form ⊢ ∃ c, ..., and secondly we need to know how to use a hypothesis of the form ∃ c, ....
+```
+
+
+```
