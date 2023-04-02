@@ -1319,3 +1319,22 @@ a b n : mynat,
 f_1 : a + n = b + n → a = b,
 f : a + succ n = b + succ n
 ⊢ a = b
+
+Tried something:
+```
+induction c with d hd generalizing b,
+cases b with k,
+intro h,
+refl,
+intro p,
+induction a with m,
+rw zero_mul at p,
+rw zero_mul at p,
+have p_1 := ha(p),
+exfalso,
+exact p_1,
+rw mul_zero at p,
+apply a_ih,
+intro q,
+```
+
