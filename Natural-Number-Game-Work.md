@@ -1505,6 +1505,18 @@ have h := eq_zero_of_add_right_eq_self hd,
 ≤ is antisymmetric. 
 
 ```
+cases hab with k h,
+cases hba with p q,
+rw q at h,
+symmetry at h,
+rw add_assoc at h,
+have t :=eq_zero_of_add_right_eq_self h,
+have s :=add_right_eq_zero t,
+symmetry at q,
+rw s at q,
+rw add_zero at q,
+symmetry,
+exact q,
 
 ```
 
