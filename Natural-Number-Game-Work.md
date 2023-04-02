@@ -1131,3 +1131,4 @@ exact add_right_eq_zero(h),
 Now you have eq_zero_or_eq_zero_of_mul_eq_zero this is pretty straightforward.
 
 **Theorem**. ab=0, if and only if at least one of a or b is equal to zero.
+
