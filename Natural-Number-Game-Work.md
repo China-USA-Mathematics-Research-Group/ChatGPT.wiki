@@ -1108,4 +1108,9 @@ right,
 rw mul_zero at h,
 exact h,
 ```
+It now gives:
+case mynat.succ
+a n : mynat,
+h : a * succ n = 0
+⊢ a = 0 ∨ succ n = 0
 
