@@ -1566,3 +1566,23 @@ case mynat.succ
 b a : mynat
 ⊢ a + 1 ≤ b ∨ b ≤ a + 1
 
+
+```
+revert a,
+induction b with k h,
+intro a,
+right,
+exact zero_le a,
+intro a,
+cases a with p q,
+left,
+exact zero_le(succ k),
+cases h p,
+left,
+apply succ_le_succ p k,
+exact h_1,
+right,
+apply succ_le_succ k p,
+exact h_1,
+
+```
