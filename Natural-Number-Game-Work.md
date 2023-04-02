@@ -1360,3 +1360,23 @@ d : mynat,
 hd : ∀ (b : mynat), a * b = a * d → b = d,
 b : mynat
 ⊢ a * b = a * succ d → b = succ d
+
+I didn't get anywhere with above. So, I tried it again from the beginning. So far, 
+```
+induction c with d hd generalizing b,
+induction b with n hd,
+intro h,
+rw mul_zero at h,
+exact h,
+intro h,
+induction a with k,
+rw zero_mul at h,
+rw zero_mul at h,
+have h_1 := ha(h),
+exfalso,
+exact h_1,
+rw succ_mul at h,
+rw mul_zero at h,
+rw add_comm at h,
+exact add_right_eq_zero(h),
+```
