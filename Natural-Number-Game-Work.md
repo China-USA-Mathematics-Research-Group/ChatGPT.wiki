@@ -1427,7 +1427,7 @@ But because a ≤ b is defined as ∃ (c : mynat), b = a + c, you do not need to
 
 A new construction like ∃ means that we need to learn how to manipulate it. There are two situations. Firstly we need to know how to solve a goal of the form ⊢ ∃ c, ..., and secondly we need to know how to use a hypothesis of the form ∃ c, ....
 
-
+if you are lazy you can just use the ring tactic, which is a powerful AI which will solve any equality in algebra which can be proved using the standard rules of addition and multiplication. 
 ```
 --rw le_iff_exists_add,
 use 1,
@@ -1440,5 +1440,26 @@ The ≤ relation is reflexive. In other words, if x is a natural number, then x�
 ```
 use 0,
 rw add_zero,
+refl,
+```
+## Level 3: le_refl
+
+```
+intro f,
+rw le_iff_exists_add at f,
+cases f with c fc,
+cases c,
+use 1,
+rw add_zero at fc,
+rw add_one_eq_succ,
+rw succ_eq_succ_iff,
+exact fc,
+rw add_succ at fc,
+use succ c+1,
+rw succ_add,
+rw add_succ,
+rw fc,
+rw add_one_eq_succ,
+rw add_succ,
 refl,
 ```
