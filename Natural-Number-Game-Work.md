@@ -1132,3 +1132,18 @@ Now you have eq_zero_or_eq_zero_of_mul_eq_zero this is pretty straightforward.
 
 **Theorem**. ab=0, if and only if at least one of a or b is equal to zero.
 
+I first tried:
+```
+split,
+intro h,
+```
+It gives 
+2 goals
+a b : mynat,
+h : a * b = 0
+⊢ a = 0 ∨ b = 0
+ 
+a b : mynat
+⊢ a = 0 ∨ b = 0 → a * b = 0
+
+But I was not sure what to do to use **eq_zero_or_eq_zero_of_mul_eq_zero** (proved in level 2) to finish the first goal.  
