@@ -1101,3 +1101,11 @@ a n : mynat,
 h : a * succ n = 0
 ⊢ a = 0
 
+Then I thought it for a while, it doesn't seem to work. I tried another:
+```
+cases b with n, 
+right,
+rw mul_zero at h,
+exact h,
+```
+
