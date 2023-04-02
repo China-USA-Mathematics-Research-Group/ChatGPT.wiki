@@ -1147,3 +1147,30 @@ a b : mynat
 ⊢ a = 0 ∨ b = 0 → a * b = 0
 
 But I was not sure what to do to use **eq_zero_or_eq_zero_of_mul_eq_zero** (proved in level 2) to finish the first goal.  
+So I kill the first goal by repeating the proof of level 2. Then I got stuck again at this:
+
+```
+split,
+intro h,
+cases b with n,
+right,
+rw mul_zero at h,
+exact h,
+rw mul_succ at h,
+left,
+rw add_comm at h,
+exact add_right_eq_zero(h),
+intro h,
+cases h with p q,
+(unfinished)
+```
+2 goals
+case or.inl
+a b : mynat,
+p : a = 0
+⊢ a * b = 0
+ 
+case or.inr
+a b : mynat,
+q : b = 0
+⊢ a * b = 0
