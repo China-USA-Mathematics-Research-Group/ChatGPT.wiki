@@ -1228,3 +1228,30 @@ have f := ha(h),
 exfalso,
 exact f,
 ```
+To solve the second goal, then I did this, then it seems to go into a bad loop:
+```
+intro h,
+cases a with n at h,
+rw zero_mul at h,
+rw zero_mul at h,
+have f := ha(h),
+exfalso,
+exact f,
+rw succ_mul at h,
+rw succ_mul at h,
+cases n with k at h,
+rw zero_mul at h,
+rw zero_add at h,
+rw zero_mul at h,
+rw zero_add at h,
+exact h,
+rw succ_mul at h,
+rw succ_mul at h,
+(unfinished)
+```
+
+case mynat.succ
+b c k : mynat,
+ha : succ (succ k) ≠ 0,
+h : k * b + b + b = k * c + c + c
+⊢ b = c
