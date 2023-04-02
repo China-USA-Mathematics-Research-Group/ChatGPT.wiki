@@ -1477,6 +1477,13 @@ refl,
 
 Another straightforward one. But I don't find it easy at all!!!
 
+The solution below again I learned from other. The trick is to use **cases hab** and **cases hbc**.
 ```
-
+cases hab with k h,
+cases hbc with p q,
+rw q,
+rw h,
+use k+p,
+rw add_assoc,
+refl,
 ```
