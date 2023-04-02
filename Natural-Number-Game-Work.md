@@ -1586,3 +1586,9 @@ apply succ_le_succ k p,
 exact h_1,
 
 ```
+## Level 10: le_succ_self 
+Can you find the two-line proof? 
+```
+use 1,
+exact succ_eq_add_one(a),
+```
