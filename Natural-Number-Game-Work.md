@@ -1255,3 +1255,28 @@ b c k : mynat,
 ha : succ (succ k) ≠ 0,
 h : k * b + b + b = k * c + c + c
 ⊢ b = c
+
+I tried the following:
+```
+intro h,
+cases a with n at h,
+rw zero_mul at h,
+rw zero_mul at h,
+have f := ha(h),
+exfalso,
+exact f,
+cases c with k,
+rw mul_zero at h,
+rw succ_mul at h,
+rw add_comm at h,
+exact add_right_eq_zero(h),
+(unfinished)
+```
+Get me up to: 
+
+case mynat.succ
+b n : mynat,
+ha : succ n ≠ 0,
+k : mynat,
+h : succ n * b = succ n * succ k
+⊢ b = succ k
