@@ -1434,3 +1434,11 @@ use 1,
 exact add_comm 1 x,
 
 ```
+## Level 2: le_refl
+
+The ≤ relation is reflexive. In other words, if x is a natural number, then x≤x.
+```
+use 0,
+rw add_zero,
+refl,
+```
