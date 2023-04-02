@@ -1380,3 +1380,10 @@ rw mul_zero at h,
 rw add_comm at h,
 exact add_right_eq_zero(h),
 ```
+case mynat.succ
+a : mynat,
+ha : a ≠ 0,
+d : mynat,
+hd : ∀ (b : mynat), a * b = a * d → b = d,
+b : mynat
+⊢ a * b = a * succ d → b = succ d
