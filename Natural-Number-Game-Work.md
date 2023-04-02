@@ -1524,4 +1524,9 @@ exact q,
 We proved add_right_eq_zero back in advanced addition world. Remember that you can do things like have h2 := add_right_eq_zero h1 if h1 : a + c = 0.
 
 For all naturals a, if a≤0 then a=0.
-
+```
+cases h with k h,
+symmetry at h,
+have p := add_right_eq_zero h,
+exact p,
+```
