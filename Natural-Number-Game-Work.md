@@ -1280,3 +1280,34 @@ ha : succ n ≠ 0,
 k : mynat,
 h : succ n * b = succ n * succ k
 ⊢ b = succ k
+
+But I don't know how to work it out, so I did another:
+```
+induction c with d hd generalizing b,
+cases b with k,
+intro h,
+refl,
+intro p,
+induction a with m,
+rw zero_mul at p,
+rw zero_mul at p,
+have p_1 := ha(p),
+exfalso,
+exact p_1,
+```
+2 goals
+case mynat.succ
+k m : mynat,
+a_ih : m ≠ 0 → m * succ k = m * 0 → succ k = 0,
+ha : succ m ≠ 0,
+p : succ m * succ k = succ m * 0
+⊢ succ k = 0
+ 
+case mynat.succ
+a : mynat,
+ha : a ≠ 0,
+d : mynat,
+hd : ∀ (b : mynat), a * b = a * d → b = d,
+b : mynat
+⊢ a * b = a * succ d → b = succ d
+
