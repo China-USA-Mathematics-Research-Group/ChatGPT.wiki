@@ -1312,3 +1312,10 @@ hd : ∀ (b : mynat), a * b = a * d → b = d,
 b : mynat
 ⊢ a * b = a * succ d → b = succ d
 
+I went back to level 5 of Advanced Addition World, where we try to prove **add_right_cancel**. Try to see if there is any idea useful I could borrow from.
+In particular, after a few tactics, in that proof, we arrive 
+case mynat.succ
+a b n : mynat,
+f_1 : a + n = b + n → a = b,
+f : a + succ n = b + succ n
+⊢ a = b
