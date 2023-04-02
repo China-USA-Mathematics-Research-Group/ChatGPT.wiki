@@ -1531,3 +1531,15 @@ have p := add_right_eq_zero h,
 exact p,
 ```
 Again, the tricky thing here for me is to start with **cases**. Then we can apply **have**.
+
+
+## Level 8: succ_le_succ
+
+For all naturals a and b, if a≤b, then succ(a)≤ succ(b).
+```
+cases h with p q,
+use p,
+rw succ_add,
+rw q,
+refl,
+```
