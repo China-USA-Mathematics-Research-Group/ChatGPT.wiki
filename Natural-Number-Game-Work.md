@@ -1217,3 +1217,14 @@ b c n : mynat,
 ha : succ n ≠ 0,
 h : succ n * b = succ n * c
 ⊢ b = c
+
+For the first goal, I mimic the level 1 proof, solved it with:
+```
+intro h,
+cases a with n at h,
+rw zero_mul at h,
+rw zero_mul at h,
+have f := ha(h),
+exfalso,
+exact f,
+```
