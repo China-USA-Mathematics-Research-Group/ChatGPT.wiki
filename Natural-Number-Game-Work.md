@@ -1195,5 +1195,25 @@ simp,
 rw q,
 simp,
 ```
-## Level 3: mul_eq_zero_iff
+## Level 4: mul_left_cancel
+
 **Theorem**. If a≠0, b and c are natural numbers such that ab=ac, then b=c.
+
+I start with:
+```
+intro h,
+cases a with n at h,
+rw zero_mul at h,
+rw zero_mul at h,
+```
+2 goals
+b c : mynat,
+ha : 0 ≠ 0,
+h : 0 = 0
+⊢ b = c
+ 
+case mynat.succ
+b c n : mynat,
+ha : succ n ≠ 0,
+h : succ n * b = succ n * c
+⊢ b = c
