@@ -1426,7 +1426,11 @@ le_iff_exists_add (a b : mynat) :
 But because a ≤ b is defined as ∃ (c : mynat), b = a + c, you do not need to rw le_iff_exists_add, you can just pretend when you see a ≤ b that it says ∃ (c : mynat), b = a + c. 
 
 A new construction like ∃ means that we need to learn how to manipulate it. There are two situations. Firstly we need to know how to solve a goal of the form ⊢ ∃ c, ..., and secondly we need to know how to use a hypothesis of the form ∃ c, ....
-```
 
+
+```
+--rw le_iff_exists_add,
+use 1,
+exact add_comm 1 x,
 
 ```
