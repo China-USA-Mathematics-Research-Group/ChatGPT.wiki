@@ -1107,6 +1107,7 @@ cases b with n,
 right,
 rw mul_zero at h,
 exact h,
+(unfinished)
 ```
 It now gives:
 case mynat.succ
@@ -1114,3 +1115,14 @@ a n : mynat,
 h : a * succ n = 0
 ⊢ a = 0 ∨ succ n = 0
 
+So I kill it with:
+```
+cases b with n, 
+right,
+rw mul_zero at h,
+exact h,
+rw mul_succ at h,
+rw add_comm at h,
+left,
+exact add_right_eq_zero(h),
+```
