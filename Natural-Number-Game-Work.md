@@ -1387,3 +1387,33 @@ d : mynat,
 hd : ∀ (b : mynat), a * b = a * d → b = d,
 b : mynat
 ⊢ a * b = a * succ d → b = succ d
+
+The solution deserves some remarks. I bold the tactics that have been overlooked. 
+
+```
+induction c with d hd generalizing b,
+rw mul_zero a,
+intro h,
+**rw mul_eq_zero_iff at h**,
+cases h with a b,
+exfalso,
+exact ha(a),
+exact b,
+intro h_1,
+cases b,
+rw mul_zero at h_1,
+symmetry at h_1,
+rw mul_eq_zero_iff a(succ d) at h_1,
+cases h_1,
+exfalso,
+exact ha(h_1),
+symmetry,
+exact h_1,
+apply succ_eq_succ_of_eq,
+rw mul_succ at h_1,
+rw mul_succ at h_1,
+rw add_right_cancel_iff at h_1,
+have h_2 := hd(b),
+exact h_2(h_1),
+```
+
