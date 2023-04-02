@@ -1471,3 +1471,9 @@ use a,
 rw zero_add,
 refl,
 ```
+## Level 5: le_trans
+
+≤ is transitive. 
+```
+
+```
