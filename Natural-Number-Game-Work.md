@@ -1294,6 +1294,7 @@ rw zero_mul at p,
 have p_1 := ha(p),
 exfalso,
 exact p_1,
+(unfinished)
 ```
 2 goals
 case mynat.succ
