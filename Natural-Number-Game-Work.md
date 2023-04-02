@@ -1543,3 +1543,21 @@ rw succ_add,
 rw q,
 refl,
 ```
+
+## Level 9: le_total 
+After a few steps, I ended at: 
+
+```
+cases a,
+cases b,
+simp,
+rw succ_eq_add_one,
+use b+1,
+rw zero_add,
+refl,
+rw succ_eq_add_one,
+```
+case mynat.succ
+b a : mynat
+⊢ a + 1 ≤ b ∨ b ≤ a + 1
+
