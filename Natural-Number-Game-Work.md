@@ -1545,6 +1545,11 @@ refl,
 ```
 
 ## Level 9: le_total 
+Try to prove
+a b : mynat
+⊢ a ≤ b ∨ b ≤ a
+
+
 After a few steps, I ended at: 
 
 ```
