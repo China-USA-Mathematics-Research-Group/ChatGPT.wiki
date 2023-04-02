@@ -1463,3 +1463,11 @@ rw add_one_eq_succ,
 rw add_succ,
 refl,
 ```
+## Level 4: zero_le
+
+For all naturals a, 0≤a.
+```
+use a,
+rw zero_add,
+refl,
+```
