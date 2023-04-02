@@ -1337,4 +1337,26 @@ rw mul_zero at p,
 apply a_ih,
 intro q,
 ```
+More goals appear :(
 
+3 goals
+k m : mynat,
+a_ih : m ≠ 0 → m * succ k = m * 0 → succ k = 0,
+ha : succ m ≠ 0,
+p : succ m * succ k = 0,
+q : m = 0
+⊢ false
+ 
+k m : mynat,
+a_ih : m ≠ 0 → m * succ k = m * 0 → succ k = 0,
+ha : succ m ≠ 0,
+p : succ m * succ k = 0
+⊢ m * succ k = m * 0
+ 
+case mynat.succ
+a : mynat,
+ha : a ≠ 0,
+d : mynat,
+hd : ∀ (b : mynat), a * b = a * d → b = d,
+b : mynat
+⊢ a * b = a * succ d → b = succ d
