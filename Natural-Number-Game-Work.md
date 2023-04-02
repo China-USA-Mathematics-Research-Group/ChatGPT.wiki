@@ -1530,3 +1530,4 @@ symmetry at h,
 have p := add_right_eq_zero h,
 exact p,
 ```
+Again, the tricky thing here for me is to start with **cases**. Then we can apply **have**.
