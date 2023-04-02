@@ -1474,6 +1474,9 @@ refl,
 ## Level 5: le_trans
 
 ≤ is transitive. 
+
+Another straightforward one. But I don't find it easy at all!!!
+
 ```
 
 ```
