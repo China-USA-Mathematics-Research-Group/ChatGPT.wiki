@@ -1174,3 +1174,24 @@ case or.inr
 a b : mynat,
 q : b = 0
 ⊢ a * b = 0
+
+But, I finished it with **simp**!!! Happy ending.
+
+```
+split,
+intro h,
+cases b with n,
+right,
+rw mul_zero at h,
+exact h,
+rw mul_succ at h,
+left,
+rw add_comm at h,
+exact add_right_eq_zero(h),
+intro h,
+cases h with p q,
+rw p,
+simp,
+rw q,
+simp,
+```
