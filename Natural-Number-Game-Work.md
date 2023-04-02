@@ -1195,3 +1195,5 @@ simp,
 rw q,
 simp,
 ```
+## Level 3: mul_eq_zero_iff
+**Theorem**. If a≠0, b and c are natural numbers such that ab=ac, then b=c.
