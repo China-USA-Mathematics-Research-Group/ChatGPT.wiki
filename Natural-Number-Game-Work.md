@@ -1594,7 +1594,7 @@ exact succ_eq_add_one(a),
 ```
 
 
-## Level 11: 
+## Level 11: add_le_add_right,
 
 If you're faced with a goal of the form for all t, ..., then the next line is "so let t be arbitrary". The way to do this in Lean is intro t.
 a b : mynat
@@ -1608,3 +1608,14 @@ use n,
 rw add_right_comm,
 refl,
 ```
+## Level 12: le_of_succ_le_succ,
+
+
+a b : mynat
+⊢ succ a ≤ succ b → a ≤ b
+
+```
+
+```
+
+
