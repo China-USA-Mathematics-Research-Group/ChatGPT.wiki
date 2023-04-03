@@ -1608,7 +1608,7 @@ use n,
 rw add_right_comm,
 refl,
 ```
-## Level 12: le_of_succ_le_succ,
+## Level 12: le_of_succ_le_succ
 
 
 a b : mynat
@@ -1622,6 +1622,18 @@ rw succ_inj(k),
 use h,
 refl,
 ```
+
+## Level 13: not_succ_le_self
+
+
+For all naturals a, succ(a) is not at most a.
+
+```
+
+```
+
+
+
 
 
 
