@@ -1592,3 +1592,19 @@ Can you find the two-line proof?
 use 1,
 exact succ_eq_add_one(a),
 ```
+
+
+## Level 11: 
+
+If you're faced with a goal of the form for all t, ..., then the next line is "so let t be arbitrary". The way to do this in Lean is intro t.
+a b : mynat
+⊢ a ≤ b → ∀ (t : mynat), a + t ≤ b + t
+```
+intro t,
+induction t with n,
+rw t_h,
+intro t,
+use n,
+rw add_right_comm,
+refl,
+```
