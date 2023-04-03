@@ -1615,7 +1615,14 @@ a b : mynat
 ⊢ succ a ≤ succ b → a ≤ b
 
 ```
-
+intro f,
+cases f with h k,
+rw succ_add at k,
+rw succ_inj(k), 
+use h,
+refl,
 ```
+
+
 
 
