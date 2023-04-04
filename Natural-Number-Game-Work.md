@@ -1656,7 +1656,25 @@ rw succ_add at q,
 exact succ_inj(q),
 ```
 
+## Level 14: add_le_add_left
 
+First, I did something like this: 
+
+```
+induction t with n,
+rw zero_add,
+rw zero_add,
+exact h,
+rw succ_add,
+rw succ_add,
+(unfinished)
+```
+case mynat.succ
+a b : mynat,
+h : a ≤ b,
+n : mynat,
+t_ih : n + a ≤ n + b
+⊢ succ (n + a) ≤ succ (n + b)
 
 
 
