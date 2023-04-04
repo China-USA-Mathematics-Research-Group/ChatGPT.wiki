@@ -1643,8 +1643,18 @@ p n : mynat,
 a_ih : n = succ (n + p) → false,
 q : succ n = succ (succ n + p)
 ⊢ false
-
-
+```
+intro h,
+cases h with p q,
+rw succ_add at q,
+induction a with n,
+rw zero_add at q,
+have r := zero_ne_succ(p),
+exact r(q),
+apply a_ih,
+rw succ_add at q,
+exact succ_inj(q),
+```
 
 
 
