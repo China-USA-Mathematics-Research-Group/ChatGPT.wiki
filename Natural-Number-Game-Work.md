@@ -1694,4 +1694,29 @@ a_ih : n ≤ b → t + n ≤ t + b,
 h : succ n ≤ b
 ⊢ t + succ n ≤ t + b
 
-
+Finally I solved it with another start! 
+```
+cases t with p q,
+rw zero_add,
+rw zero_add,
+exact h,
+rw succ_add,
+rw succ_add,
+cases p with q s,
+rw zero_add,
+rw zero_add,
+cases h with k s,
+use k,
+rw succ_add,
+rw s,
+refl,
+rw succ_add,
+rw succ_add,
+cases h with k s,
+use k,
+rw succ_add,
+rw succ_add,
+rw s,
+rw add_assoc,
+refl,
+```
