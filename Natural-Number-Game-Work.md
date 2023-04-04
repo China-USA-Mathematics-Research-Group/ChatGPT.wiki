@@ -1676,5 +1676,22 @@ n : mynat,
 t_ih : n + a ≤ n + b
 ⊢ succ (n + a) ≤ succ (n + b)
 
+I didn't see how this would work out: I tried to create a new hypothesis like n+a <= n+b, so I can use that to finish the goal, but I don't find a way.
+So I redid something like: 
+```
+induction a with n,
+cases h with p q,
+use p,
+rw q,
+rw add_assoc,
+refl,
+(unfinished)
+```
+It ends up as
+case mynat.succ
+b t n : mynat,
+a_ih : n ≤ b → t + n ≤ t + b,
+h : succ n ≤ b
+⊢ t + succ n ≤ t + b
 
 
