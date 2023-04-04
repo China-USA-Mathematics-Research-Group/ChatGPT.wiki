@@ -1720,3 +1720,19 @@ rw s,
 rw add_assoc,
 refl,
 ```
+
+## Level 15: introducing <
+
+To get the remaining collectibles in this world, we need to give a definition of <. By default, the definition of a < b in Lean, once ≤ is defined, is this:
+
+a < b := a ≤ b ∧ ¬ (b ≤ a)
+
+. But a much more usable definition would be this:
+
+a < b := succ(a) ≤ b
+
+. Let's prove that these two definitions are the same
+
+```
+
+```
