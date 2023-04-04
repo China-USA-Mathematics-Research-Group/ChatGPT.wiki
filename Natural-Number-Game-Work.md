@@ -1733,6 +1733,25 @@ a < b := succ(a) ≤ b
 
 . Let's prove that these two definitions are the same
 
+I first tried something like:
 ```
-
+intro h,
+cases h with k h,
+cases k with p q,
+cases p,
+rw add_zero at q,
+(unfinished)
 ```
+resulting
+2 goals
+a b : mynat,
+h : ¬b ≤ a,
+q : b = a
+⊢ succ a ≤ b
+ 
+case mynat.succ
+a b : mynat,
+h : ¬b ≤ a,
+p : mynat,
+q : b = a + succ p
+⊢ succ a ≤ b
