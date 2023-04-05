@@ -1755,3 +1755,23 @@ h : ¬b ≤ a,
 p : mynat,
 q : b = a + succ p
 ⊢ succ a ≤ b
+
+I did not realize use **apply h3** will help change the goal. The rest is not very hard.
+```
+intro h,
+cases h with h1 h3,
+cases h1 with k1 h5,
+cases k1 with k2 h6,
+exfalso,
+rw add_zero at h5,
+apply h3,
+use 0,
+rw add_zero,
+symmetry,
+exact h5,
+use k2,
+rw succ_add,
+rw h5,
+rw add_succ,
+refl,
+```
