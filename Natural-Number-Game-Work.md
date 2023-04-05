@@ -1775,3 +1775,32 @@ rw h5,
 rw add_succ,
 refl,
 ```
+## Level 16: equivalence of two definitions of <
+
+I have some hard time with this goal:
+a b : mynat,
+h : succ a ≤ b
+⊢ ¬b ≤ a
+
+```
+intro h,
+split,
+cases h with k1 k2,
+rw k2,
+use succ(k1),
+rw succ_add,
+rw add_succ,
+refl,
+intro k,
+cases h with k1 k2,
+rw k2 at k,
+cases k with k3 k4,
+(unfinished)
+```
+End up at:
+
+a b k1 : mynat,
+k2 : b = succ a + k1,
+k3 : mynat,
+k4 : a = succ a + k1 + k3
+⊢ false
